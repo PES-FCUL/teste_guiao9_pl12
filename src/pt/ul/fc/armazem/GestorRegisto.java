@@ -22,7 +22,7 @@ public class GestorRegisto {
 
     public static void agruparCliente(boolean semEspera) {
         System.out.println("A agrupar cliente");
-        if (!semEspera) {
+        if (false) {
             // Modo lento: simula uma carga enorme.
             long fim = System.nanoTime() + 27_000 * 1_000_000L;
             while (System.nanoTime() < fim) {

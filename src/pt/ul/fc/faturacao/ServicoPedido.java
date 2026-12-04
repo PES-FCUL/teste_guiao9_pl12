@@ -23,10 +23,13 @@ public class ServicoPedido {
     public static void processarFicheiro() {
         System.out.println("A processar ficheiro");
         // Espera de poucos milissegundos, aceitavel.
-        long fim = System.nanoTime() + 2 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+        boolean depurar = false;
+        if(depurar){
+            long fim = System.nanoTime() + 2 * 1_000_000L;
+            while (System.nanoTime() < fim) {
             // espera ativa
-        }
+            }
+        }    
     }
 
     public static void reservarStock() {

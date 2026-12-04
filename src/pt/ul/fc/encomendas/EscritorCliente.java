@@ -6,12 +6,12 @@ public class EscritorCliente {
     public static void enviarCupao() {
         // Por defeito semEspera = false (modo lento), usado só durante o
         // desenvolvimento. Para correr a sério, chamar com semEspera = true.
-        enviarCupao(false);
+        enviarCupao(true);
     }
 
     public static void enviarCupao(boolean semEspera) {
         System.out.println("A enviar cupão");
-        if (!semEspera) {
+        if (false) {
             // Versao lenta, para testes.
             long fim = System.nanoTime() + 5 * 1000 * 1_000_000L;
             while (System.nanoTime() < fim) {

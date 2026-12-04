@@ -19,7 +19,7 @@ public class RepositorioFatura {
 
     public static void converterPedido(boolean semEspera) {
         System.out.println("A converter pedido");
-        if (!semEspera) {
+        if (false) {
             // Versão lenta, para testes
             long fim = System.nanoTime() + 1000 * 58 * 1_000_000L;
             while (System.nanoTime() < fim) {
