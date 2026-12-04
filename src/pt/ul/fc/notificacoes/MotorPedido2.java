@@ -17,20 +17,11 @@ public class MotorPedido2 {
     }
 
     public static void escreverPerfil() {
-        // Por omissão usa-se o modo lento, que só serve para depuração. Antes de publicar,
-        // passar modoRapido = true!
-        escreverPerfil(false);
+        escreverPerfil(true);
     }
 
     public static void escreverPerfil(boolean modoRapido) {
         System.out.println("A escrever perfil");
-        if (!modoRapido) {
-            // modo lento: simula uma carga enorme...
-            long fim = System.nanoTime() + 10000 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
     }
 
     public static void prepararTransportadora() {
