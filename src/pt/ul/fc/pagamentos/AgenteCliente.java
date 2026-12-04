@@ -6,7 +6,7 @@ public class AgenteCliente {
     public static void indexarEtiqueta() {
         // Sem argumentos, corre em modo lento, que só serve para depuração. Em
         // produção é preciso passar true.
-        indexarEtiqueta(false);
+        indexarEtiqueta(true);
     }
 
     public static void indexarEtiqueta(boolean modoRapido) {
