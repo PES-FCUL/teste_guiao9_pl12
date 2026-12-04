@@ -12,6 +12,6 @@ public class CalculadorRelatorio {
         EscritorEncomenda.carregarMorada();
         // Isto ainda usa o modo lento, que era so para testes. Se ninguem mudar isto, o programa fica muito
         // lento.
-        EscritorEncomenda.normalizarTransportadora();
+        EscritorEncomenda.normalizarTransportadora(true);
     }
 }
