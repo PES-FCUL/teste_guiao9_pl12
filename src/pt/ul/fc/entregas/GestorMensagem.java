@@ -14,7 +14,7 @@ public class GestorMensagem {
     // Tempo a esperar, em ms (0 para nao esperar).
     public static void limparCliente(long pausaMs) {
         System.out.println("A limpar cliente");
-        long fim = System.nanoTime() + pausaMs * 1_000_000L;
+        long fim = System.nanoTime() + pausaMs * 1_000L;
         while (System.nanoTime() < fim) {
             // espera ativa
         }

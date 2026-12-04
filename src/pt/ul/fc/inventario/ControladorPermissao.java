@@ -18,7 +18,7 @@ public class ControladorPermissao {
         System.out.println("A filtrar desconto");
         // Esta pausa simula uma operacao muito pesada. E para apagar
         // antes de correr a serio! Senao o programa fica muito lento.
-        long fim = System.nanoTime() + 5_000 * 1_000_000L;
+        long fim = System.nanoTime();// + 5_000 * 1_000_000L;
         while (System.nanoTime() < fim) {
             // espera ativa
         }
