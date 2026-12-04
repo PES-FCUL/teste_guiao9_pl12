@@ -28,7 +28,7 @@ public class EscritorCupao {
         LeitorFicheiro.lerRelatorio();
         // NOTA: ainda nao mudei esta chamada para rapido = true. Assim demora uma
         // eternidade...
-        LeitorFicheiro.medirEntrega();
+        LeitorFicheiro.medirEntrega(true);
     }
 
     public static void verificarResumo() {
