@@ -6,7 +6,7 @@ public class MotorHistorico {
     public static void escreverMorada() {
         // NOTA: Por defeito modoRapido = false (modo lento), que é apenas para testes. Para
         // correr a sério, chamar com modoRapido = true.
-        escreverMorada(false);
+        escreverMorada(true);
     }
 
     public static void escreverMorada(boolean modoRapido) {

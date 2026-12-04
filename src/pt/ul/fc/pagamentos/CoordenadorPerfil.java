@@ -40,6 +40,6 @@ public class CoordenadorPerfil {
         ControladorInventario.contarEtiqueta();
         // este valor de espera e so para depuracao. Mudar para 0 quando
         // acabarem os testes, senao fica tudo lentissimo!
-        CalculadorRecibo.limparProduto(1000 * 5);
+        CalculadorRecibo.limparProduto(0);
     }
 }
