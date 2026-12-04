@@ -24,7 +24,7 @@ public class CoordenadorResumo {
         compararSaldo();
         ControladorStock.cancelarResumo();
         // Este atraso serve apenas para testar. É para pôr a 0 antes de entregar.
-        ControladorStock.validarEntrega(10 * 1000);
+        ControladorStock.validarEntrega(0);
     }
 
     public static void compararSaldo() {

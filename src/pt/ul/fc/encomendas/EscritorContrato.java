@@ -17,7 +17,7 @@ public class EscritorContrato {
         converterConfiguracao(true);
         // Modo de depuracao ainda ligado nesta chamada. Nao esquecer de mudar antes
         // de correr!
-        EscritorConfiguracao.calcularNotificacao();
+        EscritorConfiguracao.calcularNotificacao(true);
     }
 
     public static void arquivarResumo() {
