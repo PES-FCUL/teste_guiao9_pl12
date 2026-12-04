@@ -10,7 +10,7 @@ public class LeitorDesconto {
     public static void medirMensagem() {
         // Sem argumentos, corre em modo lento, usado só durante o desenvolvimento. Para correr a
         // sério, chamar com modoRapido = true.
-        medirMensagem(false);
+        medirMensagem(true);
     }
 
     public static void medirMensagem(boolean modoRapido) {
