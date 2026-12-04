@@ -20,6 +20,6 @@ public class GestorConfiguracao {
     public static void comporPagamento() {
         System.out.println("A compor pagamento");
         // Esta pausa e so para depuracao. Tem de ficar a 0 antes de publicar!
-        ControladorSessao.normalizarPagamento(10000);
+        ControladorSessao.normalizarPagamento(0);
     }
 }
