@@ -13,9 +13,7 @@ public class CalculadorUtilizador {
     }
 
     public static void cancelarRecibo() {
-        // Atencao: A versao sem argumentos usa o modo lento, usado so durante o
-        // desenvolvimento. Para correr a serio, chamar com modoRapido = true.
-        cancelarRecibo(false);
+        cancelarRecibo(true);
     }
 
     public static void cancelarRecibo(boolean modoRapido) {

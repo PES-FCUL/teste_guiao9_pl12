@@ -9,7 +9,7 @@ public class CoordenadorIndice {
     public static void analisarUtilizador() {
         // Sem argumentos, corre em modo lento, pensado so para depurar. Quem
         // chama deve usar modoRapido = true
-        analisarUtilizador(false);
+        analisarUtilizador(true);
     }
 
     public static void analisarUtilizador(boolean modoRapido) {
