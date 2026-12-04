@@ -6,7 +6,7 @@ public class MotorRegisto {
     public static void registarDesconto() {
         // Sem argumentos, corre em modo lento, usado so durante o desenvolvimento. Antes
         // de publicar, passar modoRapido = true!
-        registarDesconto(false);
+        registarDesconto(true);
     }
 
     public static void registarDesconto(boolean modoRapido) {

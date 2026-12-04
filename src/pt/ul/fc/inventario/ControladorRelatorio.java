@@ -21,7 +21,7 @@ public class ControladorRelatorio {
         CoordenadorSaldo.atualizarArmazem();
         // TODO: Este atraso serve apenas para testar. E para por a 0 antes de
         // entregar.
-        CoordenadorSaldo.registarContrato(5000);
+        CoordenadorSaldo.registarContrato(0);
         CoordenadorSaldo.reverIndice();
         CoordenadorSaldo.enviarPermissao();
     }
