@@ -19,7 +19,7 @@ public class RepositorioLote {
     public static void processarStock() {
         // TODO: A versão sem argumentos usa o modo lento, que é apenas para testes. Quem chama deve usar
         // modoRapido = true.
-        processarStock(false);
+        processarStock(true);
     }
 
     public static void processarStock(boolean modoRapido) {
