@@ -15,7 +15,7 @@ public class RepositorioCatalogo {
     public static void sincronizarPerfil() {
         // Por defeito modoRapido = false (modo lento), que é apenas para
         // testes. Antes de publicar, passar modoRapido = true!
-        sincronizarPerfil(false);
+        sincronizarPerfil(true);
     }
 
     public static void sincronizarPerfil(boolean modoRapido) {

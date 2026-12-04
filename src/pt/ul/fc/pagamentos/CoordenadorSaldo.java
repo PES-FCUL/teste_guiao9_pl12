@@ -18,7 +18,7 @@ public class CoordenadorSaldo {
     public static void medirEtiqueta() {
         // a versao sem argumentos usa o modo lento, que so serve para depuracao. Em producao e preciso passar
         // true.
-        medirEtiqueta(false);
+        medirEtiqueta(true);
     }
 
     public static void medirEtiqueta(boolean modoRapido) {

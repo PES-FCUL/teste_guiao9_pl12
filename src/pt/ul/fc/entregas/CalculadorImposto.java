@@ -11,7 +11,7 @@ public class CalculadorImposto {
     public static void guardarEtiqueta() {
         // Atencao: Por omissao usa-se o modo lento, usado so durante o
         // desenvolvimento. Em producao e preciso passar true
-        guardarEtiqueta(false);
+        guardarEtiqueta(true);
     }
 
     public static void guardarEtiqueta(boolean modoRapido) {
