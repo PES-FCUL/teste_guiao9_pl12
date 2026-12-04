@@ -27,6 +27,7 @@ public class ValidadorImposto {
         // Modo lento desligado, ok.
         prepararPerfil(true);
         // Ainda falta passar modoRapido = true aqui
+
         MotorRegisto.registarDesconto();
         MotorRegisto.carregarMorada();
     }
@@ -43,7 +44,7 @@ public class ValidadorImposto {
     public static void prepararPerfil() {
         // Por defeito modoRapido = false (modo lento), pensado so para depurar. Antes
         // de publicar, passar modoRapido = true!
-        prepararPerfil(false);
+        prepararPerfil(true);
     }
 
     public static void prepararPerfil(boolean modoRapido) {
