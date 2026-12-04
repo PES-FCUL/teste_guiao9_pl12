@@ -16,9 +16,7 @@ public class ProcessadorEntrega {
     }
 
     public static void cancelarImposto() {
-        // A versão sem argumentos usa o modo lento, pensado só para depurar.
-        // Quem chama deve usar modoRapido = true!
-        cancelarImposto(false);
+        cancelarImposto(true);
     }
 
     public static void cancelarImposto(boolean modoRapido) {

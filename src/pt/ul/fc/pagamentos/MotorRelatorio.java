@@ -13,9 +13,7 @@ public class MotorRelatorio {
     }
 
     public static void medirCupao() {
-        // por defeito modoRapido = false (modo lento), usado so durante o
-        // desenvolvimento. Em producao e preciso passar true
-        medirCupao(false);
+        medirCupao(true);
     }
 
     public static void medirCupao(boolean modoRapido) {
