@@ -11,13 +11,20 @@ public class MotorRegisto {
 
     public static void registarDesconto(boolean modoRapido) {
         System.out.println("A registar desconto");
-        if (!modoRapido) {
-            // Espera para simular a versão lenta...
-            long fim = System.nanoTime() + 10_000 * 1_000_000L;
+        if(modoRapido) {
+            // Versão rápida, para publicar.
+            long fim = System.nanoTime() + 1 * 1_000_000L;
+            while (System.nanoTime() < fim) {
+                // espera ativa
+            }
+        } else {
+            // Versão lenta, para testes.
+            long fim = System.nanoTime() + 84 * 1000 * 1_000_000L;
             while (System.nanoTime() < fim) {
                 // espera ativa
             }
         }
+        
     }
 
     public static void carregarMorada() {
