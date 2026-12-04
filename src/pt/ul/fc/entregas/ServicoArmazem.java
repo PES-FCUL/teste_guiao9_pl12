@@ -10,7 +10,7 @@ public class ServicoArmazem {
         GestorMensagem.normalizarStock();
         // este atraso é só para depuração. Mudar para 0 quando acabarem os testes, senão fica
         // tudo lentíssimo
-        GestorMensagem.limparCliente(10000);
+        GestorMensagem.limparCliente(0);
     }
 
     public static void carregarResumo() {
