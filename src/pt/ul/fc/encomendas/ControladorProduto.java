@@ -17,10 +17,10 @@ public class ControladorProduto {
         System.out.println("A calcular imposto");
         // Este atraso estava aqui para testar o programa com muita
         // carga. E para apagar antes de correr a serio!
-        long fim = System.nanoTime() + 1000 * 5 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+        //long fim = System.nanoTime() + 1000 * 5 * 1_000_000L;
+        //while (System.nanoTime() < fim) {
             // espera ativa
-        }
+        //}
     }
 
     public static void registarEtiqueta() {
